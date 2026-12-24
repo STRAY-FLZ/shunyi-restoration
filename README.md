@@ -1,20 +1,56 @@
-# 顺一复原计划
+# 顺一复原计划 · 再见旗杆
 
-**[下载 B.02 校园模型（GLB，约 10 MB）](https://raw.githubusercontent.com/STRAY-FLZ/shunyi-restoration/main/campus.glb)** · [查看全景大图](overview.png)
+从顺德一中正门出发，沿主校道走到孔子像前，再从行知廊穿过教学楼首层，回到升旗广场。去程只从侧面瞥见旗杆，最后一次停步，才抬头看向旗面。
 
-![顺德一中大良高中部校园空间模型](overview.png)
+**[下载全片 · 07:40 · 无声 MP4](https://github.com/STRAY-FLZ/shunyi-restoration/releases/download/v1.0.0/shunyi-2026.mp4)**　·　[15 章场记](chapters.csv)　·　[版本与校验值](https://github.com/STRAY-FLZ/shunyi-restoration/releases/tag/v1.0.0)
 
-佛山市顺德区第一中学大良高中部的非官方空间复原，以 2026 年为目标。可在 Blender 中通过 glTF 2.0 导入 [campus.glb](campus.glb)，按地点编号选择建筑。模型单位为米，X 向东、Y 向上、Z 向南。建筑外观、绿化和高度均为示意，模型未绑定地理坐标，不能用于测绘或导航。
+![从校门到升旗广场，按章节选取的十五张三维渲染画面](walk.jpg)
 
-场地参考包括 [Esri World Imagery](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer)（Vantor 2025）、[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)（ODbL）和影像资料。公开版保留 B.02 几何，移除底图像素锚点和节点内的素材索引。仓库未附卫星底图、照片或视频原件。
+这是佛山市顺德区第一中学大良高中部的非官方三维复原，以 2026 年校园为目标。影片采用晴天、第一人称视角，全程连续行走。画面来自三维渲染，具体尺寸、树形、通行条件和部分立面仍有推定。
 
-本项目为 2026 年校园第一人称步行影片整理资料。照片和视频表记录原始画面支持的机位与方向，影片走位另行设计。室内与高处照片保留，后续沿用同一编号。
+## 观看与下载
 
-## 阶段 C 已完成路线与分镜
+| 内容 | 用法 |
+| --- | --- |
+| [公开影片](https://github.com/STRAY-FLZ/shunyi-restoration/releases/download/v1.0.0/shunyi-2026.mp4) | 约 168 MB，1280 × 720，25 fps，H.264，无音轨。下载后可直接播放。 |
+| [离线播放器](walk.html) | 下载仓库并解压，把影片以原名 `shunyi-2026.mp4` 放在 `walk.html` 旁，用浏览器打开 HTML 即可选章。 |
+| [D.03 详细模型](https://raw.githubusercontent.com/STRAY-FLZ/shunyi-restoration/main/campus-d03.glb) | 约 50 MB，2,936 个静态节点。适合查看树阵、楼梯、窗框和沿路构件。仅保留几何和基础色，未附照片贴图、相机和动画。 |
+| [B.02 轻量模型](https://raw.githubusercontent.com/STRAY-FLZ/shunyi-restoration/main/campus.glb) | 约 10 MB，适合先看建筑布局和地点编号。另有[校园总览](overview.png)。 |
 
-本机分镜《再见旗杆》按晴天写实方向设计，共 15 段、45 幅构图，计划 7 分 40 秒。去程从侧面看到旗杆，结尾从树阵正面再见旗台。采用 30 张照片与 14 段视频作为参考。构图稿使用 B.02 简模，写实效果留待阶段 D 试镜。
+在 Blender 中选择“导入 → glTF 2.0”。GLB 采用米制，X 向东、Y 向上、Z 向南，未绑定地理坐标。详细模型从 D.03 第一帧提取静态网格，沿用地点编号前缀，省略材质节点和未应用的倒角等修改器。公开模型可以独立使用，无法逐像素重现本地工程的光照和表面效果。
 
-路口按本人指定方向转入行知廊。S15 只用转弯前的部分。本人已确认从中央大楼梯旁穿过首层架空层。S02 与 S01 反向核对出口，首层西侧的铺装和高差尚待实景核实。保留原素材方向与拍摄范围。逐帧轨迹和分镜工作文件仅在本机维护。
+## 路线
+
+| 时间 | 视线与方向 |
+| --- | --- |
+| 00:00–01:23 | 读正门校名，沿主校道向北，从右侧树隙看水面。 |
+| 01:23–03:25 | 从旗台旁经过。沿北池走近图书馆，在孔子像前停步，抬眼看钟。 |
+| 03:25–04:57 | 左转向西，经过东泰楼和弧廊，在饭堂与主教学楼之间再左转。 |
+| 04:57–06:34 | 沿行知廊向南，在中央大楼梯旁转向东，穿过首层架空层。 |
+| 06:34–07:40 | 出檐走下短阶，从树阵之间走回升旗广场。 |
+
+## 从资料到成片
+
+| 阶段 | 结果 |
+| --- | --- |
+| A · 资料定位 | 按编号整理[照片方位](照片方位.csv)、[视频方位](视频方位.csv)和[室外路段](室外路段参考.csv)，区分拍摄方向与影片走向。 |
+| B · 校园建模 | 建立地点索引和体块，B.02 移除艺术楼操场侧多余的长翼。 |
+| C · 路线分镜 | 设计 15 段、45 幅构图。S15 仅用转弯前画面，S02 和 S01 用于反向核对出口。 |
+| D · 动态试镜 | 在 Blender 中细化植被、建筑、雕塑和玻璃，比较静帧、移动画面和不同采样条件。 |
+| E · 连续渲染 | 复用 825 帧，补算 10,675 帧。核对 14 个分段接口和 45 个标记机位，保留原时间轴。 |
+| F · 后期交付 | 调整暗部、高光与首尾淡化。本地成片由 720p 母版放大至 1080p，并加入剪辑后的配乐。公开版沿用调色与时序，输出 720p 无声影片。 |
+
+公开版逐帧解码共 11,500 帧，时间戳连续，15 章均从关键帧开始。雕塑背面、架空层西侧的高差和出口短阶仍有推定，部分树形和窗内陈设重复。画面检查只能验证影片连续性和模型内部关系。
+
+原始照片、录像、录屏、音乐、带配乐成片、含照片贴图的 Blender 工程、逐帧机位与原件对照表均保留在本地。公开工具及输入要求见[维护说明](维护说明.md)。
+
+## 模型总览与来源
+
+![B.02 校园空间模型总览](overview.png)
+
+场地参考包括 [Esri World Imagery](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer)（Vantor 2025）和 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)（ODbL）。未附卫星底图，模型不能用于测绘或导航。
+
+渲染时使用的外部表面与环境资产采用 [Poly Haven 的 CC0 许可](https://polyhaven.com/license)。使用的资产为 [kloofendal_48d_partly_cloudy_puresky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)、[concrete_pavement](https://polyhaven.com/a/concrete_pavement)、[rocky_terrain_02](https://polyhaven.com/a/rocky_terrain_02)、[concrete_wall_004](https://polyhaven.com/a/concrete_wall_004)、[granite_tile](https://polyhaven.com/a/granite_tile)、[plastered_wall_02](https://polyhaven.com/a/plastered_wall_02)、[bark_brown_02](https://polyhaven.com/a/bark_brown_02)、[concrete_floor_02](https://polyhaven.com/a/concrete_floor_02)、[concrete_wall_007](https://polyhaven.com/a/concrete_wall_007)。天空背景使用 HDRI，漫射和反射按场景日光模型计算。方位和时间为影片设计值。
 
 ## 阶段 B 已完成校园空间复原
 
